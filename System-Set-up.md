@@ -1,0 +1,1 @@
+This page will include wiring diagrams, necessary configuration settings, and step-by-step procedures to get P.O.N.D.S. up and running.
