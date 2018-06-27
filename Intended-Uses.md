@@ -1,0 +1,1 @@
+This page will describe the various things that P.O.N.D.S. can do when not being used as an exploitation practice and how to do them.
